@@ -1,9 +1,9 @@
 {
  "username": "LucasOtw",
- "updated": "2026-12-12",
- "total": 211,
- "active_days": 83,
- "current_streak": 9,
+ "updated": "2026-12-13",
+ "total": 212,
+ "active_days": 84,
+ "current_streak": 10,
  "longest_streak": 33,
  "best_day": {
   "date": "2026-03-16",
@@ -11,41 +11,6 @@
   "level": 4
  },
  "days": [
-  {
-   "date": "2025-12-07",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-08",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-09",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-10",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-11",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-12",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-13",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-12-14",
    "count": 0,
@@ -1863,6 +1828,11 @@
   },
   {
    "date": "2026-12-12",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-13",
    "count": 0,
    "level": 0
   }
