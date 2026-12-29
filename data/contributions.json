@@ -1,9 +1,9 @@
 {
  "username": "LucasOtw",
- "updated": "2026-12-28",
- "total": 228,
- "active_days": 98,
- "current_streak": 12,
+ "updated": "2026-12-29",
+ "total": 229,
+ "active_days": 99,
+ "current_streak": 13,
  "longest_streak": 33,
  "best_day": {
   "date": "2026-03-16",
@@ -1838,6 +1838,11 @@
   },
   {
    "date": "2026-12-28",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-29",
    "count": 0,
    "level": 0
   }
